@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.project1.teacherDashboardcontroller">
+
+   <!-- TOP HEADER -->
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="20">
+         <padding>
+            <Insets top="15" bottom="15" left="20"/>
+         </padding>
+         <Label text="Teacher Dashboard"
+                style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+      </HBox>
+   </top>
+
+   <!-- LEFT SIDEBAR -->
+   <left>
+      <VBox spacing="15" alignment="TOP_CENTER">
+         <padding>
+            <Insets top="20" left="15" right="15"/>
+         </padding>
+
+         <Button text="Overview" onAction="#loadOverview" prefWidth="150"/>
+         <Button text="Question Bank" onAction="#loadQB" prefWidth="150"/>
+         <Button text="Create Exam" onAction="#loadCreateExam" prefWidth="150"/>
+         <Button text="Schedule Exam" onAction="#loadScheduleExam" prefWidth="150"/>
+         <Button text="View Exams" onAction="#loadViewExam" prefWidth="150"/>
+         <Button text="Results" onAction="#loadResults" prefWidth="150"/>
+
+         <Separator prefWidth="150"/>
+
+         <Button text="Logout" onAction="#handleLogout" prefWidth="150"/>
+
+      </VBox>
+   </left>
+
+   <!-- CENTER DYNAMIC CONTENT -->
+   <center>
+      <StackPane fx:id="contentArea">
+         <Label text="Welcome, Teacher!"
+                style="-fx-font-size: 18px;"/>
+      </StackPane>
+   </center>
+
+</BorderPane>
